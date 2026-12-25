@@ -1,6 +1,46 @@
-# フラッシュ暗算 - FlashCalcPro - Privacy Policy & Terms of Service
+# フラッシュ暗算 ひかりの海｜プライバシーポリシー
 
-## プライバシーポリシー (Privacy Policy - Japanese)
+バージョン2.0と以前のバージョンでは、情報の取り扱いが異なります。以前の「フラッシュ計算」をお使いの方は、このページの後半にあるバージョン1.0の説明をご覧ください。
+
+## バージョン2.0「ひかりの海」
+
+<p>アカウント登録は不要です。広告や利用状況の追跡はなく、Firebaseを含む外部の解析サービスは使っていません。</p>
+
+
+
+<h3>端末に保存する情報</h3>
+
+<p>最も深く潜った記録、選べる深さ、出会った生き物、数字の速さ、背景、音の設定、遊び方を表示したかどうかなどを端末内に保存します。これらの情報を開発者のサーバーに送信することはありません。</p>
+
+<p>アプリを削除すると、その端末のアプリ内の記録も削除されます。</p>
+
+
+
+<h3>アプリの購入</h3>
+
+<p>アプリ内課金はありません。決済はAppleが処理します。開発者がクレジットカード番号などの決済情報を受け取ることはありません。Appleでの取り扱いは<a href="https://www.apple.com/legal/privacy/data/ja/app-store/">「App Storeとプライバシー」</a>をご覧ください。</p>
+
+### 以前のバージョンからの更新
+
+<p>2.0に更新すると、このアプリからFirebase Analyticsへの新たな送信は止まります。更新やアプリの削除によって、1.0からすでに送信した情報が自動的に削除されるわけではありません。Googleでの取り扱いは<a href="https://policies.google.com/privacy?hl=ja">Googleのプライバシーポリシー</a>と<a href="https://firebase.google.com/support/privacy?hl=ja">Firebaseのプライバシーとセキュリティ</a>をご覧ください。</p>
+
+### サポート・お問い合わせ
+
+<p>アプリの使い方やこのポリシーについてのご質問や、情報の取り扱い・削除に関するご相談は、<a href="mailto:tom.hasumi@gmail.com">tom.hasumi@gmail.com</a>へお寄せください。メールアドレスとお問い合わせの内容は、ご相談への対応に使います。</p>
+
+## Privacy Policy for Version 2.0
+
+The app does not collect personal data, use analytics services, show ads or track you. No account is required. Your dive records, available depths, discoveries, settings and tutorial status are stored on your device. Deleting the app removes its local records. Apple handles the app purchase. There are no in-app purchases.
+
+Upgrading to 2.0 stops Firebase Analytics reporting. Upgrading or deleting the app does not automatically erase data previously sent by version 1.0. See the version 1.0 policy below for details.
+
+For support or privacy and deletion requests, email [tom.hasumi@gmail.com](mailto:tom.hasumi@gmail.com). Your email address and message are used to respond to your request.
+
+---
+
+## バージョン1.0「フラッシュ計算」について / Version 1.0
+
+## バージョン1.0のプライバシーポリシー
 
 このページは、フラッシュ暗算 - FlashCalcPro（以下「本サービス」といいます）における、ユーザーの個人情報の取扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます。）を定めます。
 
@@ -88,7 +128,7 @@
 
 ---
 
-## Privacy Policy (English)
+## Privacy Policy for Version 1.0 (English)
 
 This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use フラッシュ暗算 - FlashCalcPro (hereinafter referred to as "the Service") and the choices you have associated with that data.
 
